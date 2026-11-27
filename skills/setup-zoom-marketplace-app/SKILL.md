@@ -91,12 +91,12 @@ webhook validation behavior.
 
 ## Primary References
 
-- [Marketplace app management](../rest-api/references/marketplace-apps.md)
-- [Marketplace template selector](../rest-api/references/marketplace-app-templates.md)
-- [Machine-readable template index](../rest-api/assets/marketplace-apps/marketplace-manifest-template-index.json)
-- [General App manifest update workflow](../rest-api/references/marketplace-manifest-update-workflow.md)
-- [OAuth](../oauth/SKILL.md)
-- [REST API](../rest-api/SKILL.md)
+- [Marketplace app management](https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-apps.md)
+- [Marketplace template selector](https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-app-templates.md)
+- [Machine-readable template index](https://github.com/zoom/skills/blob/main/skills/rest-api/assets/marketplace-apps/marketplace-manifest-template-index.json)
+- [General App manifest update workflow](https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-manifest-update-workflow.md)
+- [OAuth](https://github.com/zoom/skills/blob/main/skills/oauth/SKILL.md)
+- [REST API](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md)
 
 ## Guardrails
 

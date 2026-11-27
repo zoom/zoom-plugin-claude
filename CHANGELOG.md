@@ -4,6 +4,8 @@ All notable changes to this plugin are documented in this file.
 
 ## Unreleased
 
+- removed the bundled developer skills (cobrowse-sdk, contact-center, general, meeting-sdk, oauth, phone, probe-sdk, rest-api, rivet-sdk, rtms, scribe, summarizer, team-chat, translator, ui-toolkit, video-sdk, virtual-agent, webhooks, websockets, zoom-apps-sdk, zoom-mcp); they are maintained in https://github.com/zoom/skills
+- kept the workflow skills and repointed their links, plus README, AGENTS, and CONNECTORS references, to the zoom/skills copies
 - added Zoom AI Services Scribe Live Mode guidance for authenticated WebSocket transcription,
   PCM16 streaming, browser relay architecture, event handling, limits, and graceful shutdown
 - updated the Zoom MCP catalog for the seven current official product servers, including current Chat, Canvas, Tasks, Revenue Accelerator, Meetings, and Whiteboard endpoints and scopes

@@ -38,11 +38,11 @@ Plan a Zoom MCP workflow and decide when to use MCP alone versus a hybrid REST A
 
 - **Claude Cowork**: use the published Zoom connector and complete OAuth in Claude's connector flow.
 - **Claude Code**: for manual OAuth, start from the matching Marketplace MCP template, complete user-level OAuth, export `ZOOM_MCP_ACCESS_TOKEN`, reconnect the plugin, then continue with this skill.
-- Scope requirements differ by MCP server. Use the server-specific scope sets below and the detailed tables in [../zoom-mcp/concepts/oauth-setup.md](../zoom-mcp/concepts/oauth-setup.md).
+- Scope requirements differ by MCP server. Use the server-specific scope sets below and the detailed tables in [https://github.com/zoom/skills/blob/main/skills/zoom-mcp/concepts/oauth-setup.md](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/concepts/oauth-setup.md).
 
 ## Current Zoom MCP Servers
 
-Use [the current server catalog](../zoom-mcp/references/servers.md) for the complete tool-to-scope
+Use [the current server catalog](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md#current-official-server-catalog) for the complete tool-to-scope
 mapping. The production endpoints and scope families below were verified on 28 Jul 2026.
 
 | Server | Endpoint | Scope set |

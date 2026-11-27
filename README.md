@@ -40,15 +40,6 @@ Explicit slash workflows implemented as skills under `skills/`:
 | [`/build-zoom-bot`](skills/build-zoom-bot/SKILL.md) | Build bots, recorders, and real-time meeting processors |
 | [`/debug-zoom`](skills/debug-zoom/SKILL.md) | Triage a broken Zoom integration and isolate the failing layer |
 | [`/setup-zoom-mcp`](skills/setup-zoom-mcp/SKILL.md) | Decide when Zoom MCP fits and set up a safe Claude workflow |
-| [`/build-zoom-rest-api-app`](skills/rest-api/SKILL.md) | Route into Zoom REST endpoints, scopes, and resource patterns |
-| [`/build-zoom-meeting-sdk-app`](skills/meeting-sdk/SKILL.md) | Route into embedded Zoom meeting implementation details |
-| [`/build-zoom-video-sdk-app`](skills/video-sdk/SKILL.md) | Route into custom video-session implementation details |
-| [`/setup-zoom-webhooks`](skills/webhooks/SKILL.md) | Set up Zoom webhook subscriptions, signature verification, and handlers |
-| [`/setup-zoom-websockets`](skills/websockets/SKILL.md) | Set up Zoom WebSocket event delivery when it fits better than webhooks |
-| [`/build-zoom-team-chat-app`](skills/team-chat/SKILL.md) | Build Team Chat user or chatbot integrations |
-| [`/build-zoom-phone-integration`](skills/phone/SKILL.md) | Build Zoom Phone integrations around Smart Embed, APIs, and events |
-| [`/build-zoom-contact-center-app`](skills/contact-center/SKILL.md) | Build Contact Center app, web, or native integrations |
-| [`/build-zoom-virtual-agent`](skills/virtual-agent/SKILL.md) | Build Virtual Agent web or mobile wrapper integrations |
 
 ## Internal Routing Skills
 
@@ -61,25 +52,9 @@ These remain in the plugin as automatic routing helpers, but they are no longer 
 - [`design-mcp-workflow`](skills/design-mcp-workflow/SKILL.md)
 - [`debug-zoom-integration`](skills/debug-zoom-integration/SKILL.md)
 
-## Deep References
+## Developer Skills
 
-The plugin also keeps the original Zoom product-specific reference library under `skills/`. These are supporting references, not the primary entry surface:
-
-- [`skills/general/`](skills/general/)
-- [`skills/rest-api/`](skills/rest-api/)
-- [`skills/meeting-sdk/`](skills/meeting-sdk/)
-- [`skills/video-sdk/`](skills/video-sdk/)
-- [`skills/webhooks/`](skills/webhooks/)
-- [`skills/websockets/`](skills/websockets/)
-- [`skills/oauth/`](skills/oauth/)
-- [`skills/team-chat/`](skills/team-chat/)
-- [`skills/scribe/`](skills/scribe/)
-- [`skills/summarizer/`](skills/summarizer/)
-- [`skills/translator/`](skills/translator/)
-- [`skills/zoom-mcp/`](skills/zoom-mcp/)
-- [`skills/zoom-mcp/team-chat/`](skills/zoom-mcp/team-chat/)
-- [`skills/zoom-mcp/whiteboard/`](skills/zoom-mcp/whiteboard/)
-- [`skills/zoom-mcp/references/servers.md`](skills/zoom-mcp/references/servers.md)
+Developer skills (product references for REST API, SDKs, webhooks, RTMS, Phone, MCP, AI Services, and more) are no longer bundled in this plugin. They are maintained in [zoom/skills](https://github.com/zoom/skills). The slash workflows above link to their `zoom/skills` counterparts, and the workflow skills in this plugin route there for product detail.
 
 ## Example Workflows
 
@@ -182,7 +157,7 @@ See [CONNECTORS.md](CONNECTORS.md). The plugin works standalone from the bundled
 The current official Zoom MCP catalog contains the main Zoom MCP, Meetings, Canvas, Chat, Tasks,
 Revenue Accelerator, and Whiteboard servers. All 7 current server definitions are bundled in
 [`.mcp.json`](.mcp.json); the complete inventory and current endpoints are in
-[`skills/zoom-mcp/references/servers.md`](skills/zoom-mcp/references/servers.md).
+[`skills/zoom-mcp/SKILL.md`](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md#current-official-server-catalog).
 For new document workflows, prefer Zoom Canvas MCP. For new chat workflows, prefer Zoom Chat MCP.
 
 ## Cross-Platform Notes

@@ -30,15 +30,15 @@ Use this as the default entry skill for the plugin.
 
 Use these only after selecting the workflow:
 
-- [general](../general/SKILL.md)
-- [rest-api](../rest-api/SKILL.md)
-- [meeting-sdk](../meeting-sdk/SKILL.md)
-- [video-sdk](../video-sdk/SKILL.md)
-- [webhooks](../webhooks/SKILL.md)
-- [websockets](../websockets/SKILL.md)
-- [oauth](../oauth/SKILL.md)
-- [Marketplace app management](../rest-api/references/marketplace-apps.md)
-- [zoom-mcp](../zoom-mcp/SKILL.md)
+- [general](https://github.com/zoom/skills/blob/main/skills/general/SKILL.md)
+- [rest-api](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md)
+- [meeting-sdk](https://github.com/zoom/skills/blob/main/skills/meeting-sdk/SKILL.md)
+- [video-sdk](https://github.com/zoom/skills/blob/main/skills/video-sdk/SKILL.md)
+- [webhooks](https://github.com/zoom/skills/blob/main/skills/webhooks/SKILL.md)
+- [websockets](https://github.com/zoom/skills/blob/main/skills/websockets/SKILL.md)
+- [oauth](https://github.com/zoom/skills/blob/main/skills/oauth/SKILL.md)
+- [Marketplace app management](https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-apps.md)
+- [zoom-mcp](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md)
 
 ## Operating Rules
 

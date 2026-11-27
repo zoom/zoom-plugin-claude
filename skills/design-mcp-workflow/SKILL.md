@@ -19,9 +19,9 @@ Use this skill when the user wants Claude or another MCP-capable client to inter
 ## Workflow
 
 1. Decide whether the problem is agentic tooling, deterministic automation, or both.
-2. Route MCP-only tasks to [zoom-mcp](../zoom-mcp/SKILL.md).
-3. Route hybrid tasks to both [zoom-mcp](../zoom-mcp/SKILL.md) and [rest-api](../rest-api/SKILL.md).
-4. If Whiteboard is central, route to [zoom-mcp/whiteboard](../zoom-mcp/whiteboard/SKILL.md).
+2. Route MCP-only tasks to [zoom-mcp](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md).
+3. Route hybrid tasks to both [zoom-mcp](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md) and [rest-api](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md).
+4. If Whiteboard is central, route to [zoom-mcp/whiteboard](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/whiteboard/SKILL.md).
 5. If the client needs manual app registration, route to [setup-zoom-marketplace-app](../setup-zoom-marketplace-app/SKILL.md) and select the matching MCP template.
 6. Call out transport, auth, and client capability assumptions explicitly.
 

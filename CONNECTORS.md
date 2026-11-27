@@ -2,7 +2,7 @@
 
 This plugin works in two modes:
 
-- Standalone: Claude uses the bundled Zoom skills and reference material included with this plugin.
+- Standalone: Claude uses the bundled Zoom workflow skills included with this plugin; developer skills are in [zoom/skills](https://github.com/zoom/skills).
 - Supercharged: Claude can also use the bundled Zoom MCP servers from [`.mcp.json`](./.mcp.json) for live tool access.
 
 ## Included MCP Servers
@@ -18,7 +18,7 @@ This plugin works in two modes:
 | `zoom-whiteboard-mcp` | `https://mcp.zoom.us/mcp/whiteboard/streamable` | Whiteboard-specific MCP workflows |
 
 The complete current Zoom server inventory is in
-[skills/zoom-mcp/references/servers.md](./skills/zoom-mcp/references/servers.md).
+[https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md#current-official-server-catalog](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md#current-official-server-catalog).
 
 ## Legacy Compatibility Paths
 
@@ -59,7 +59,7 @@ export ZOOM_WHITEBOARD_MCP_ACCESS_TOKEN="your_zoom_user_oauth_access_token"
 - Plan SDK, REST API, webhook, OAuth, and MCP implementations
 - Compare Meeting SDK vs Video SDK vs Zoom Apps vs REST API
 - Debug architecture, auth, event-delivery, and integration mistakes
-- Use the deep Zoom reference library bundled in `skills/`
+- Use the deep Zoom developer skills in [zoom/skills](https://github.com/zoom/skills)
 
 ## What Connectors Add
 

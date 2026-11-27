@@ -11,7 +11,7 @@ Primary capabilities:
 - plan Zoom integrations across REST APIs, SDKs, webhooks, OAuth, and MCP
 - debug broken Zoom integrations
 - build focused Zoom implementations for meetings, bots, chat, phone, contact center, virtual agent, and AI Services workflows
-- provide deep product-specific reference material under `skills/`
+- route to deep product-specific developer skills, which live in [zoom/skills](https://github.com/zoom/skills) and are not bundled here
 
 ## Primary Entry Skills
 
@@ -28,13 +28,13 @@ Primary capabilities:
 
 - `.claude-plugin/plugin.json` — Claude plugin manifest
 - `.mcp.json` — bundled Zoom MCP server definitions
-- `skills/` — all plugin skills and supporting references
+- `skills/` — plugin workflow skills (developer skills live in zoom/skills)
 - `README.md` — user-facing overview
 - `CONNECTORS.md` — bundled MCP connector notes
-- `skills/zoom-mcp/references/servers.md` — current Zoom MCP server catalog and scope mappings
+- [zoom/skills `zoom-mcp`](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md#current-official-server-catalog) — current Zoom MCP server catalog and scope mappings
 
 ## Usage Notes
 
 - For Claude Code, install or load this as a plugin.
-- For other agent ecosystems, treat the `skills/` tree as the primary reusable asset.
-- Workflow skills are the front door; product-specific folders under `skills/` are supporting references.
+- For other agent ecosystems, treat the `skills/` tree as the reusable workflow layer.
+- Workflow skills are the front door; product-specific developer skills live in [zoom/skills](https://github.com/zoom/skills).
